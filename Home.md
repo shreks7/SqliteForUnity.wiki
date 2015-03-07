@@ -28,8 +28,11 @@ _connection.Table<PStudent> ().Where (x => x.Name == "John").FirstOrDefault ();
 //Instead
 string name = "John";
 _connection.Query<PStudent>(string.Format("select * from PStudent where Name = {0}",name));
+```
+
 Encryption
 
+```
 //To lock db
 _connection.SetDbKey(key);
 // To unlock db
