@@ -1,6 +1,6 @@
 Welcome to the SqliteForUnity wiki!
 
-Usage is similar to sqlite-net & SQLite4Unity. Reiterating it here -
+Usage is similar to sqlite-net & SQLite4Unity3D. Reiterating it here -
 
 ```
 using UnityEngine;
